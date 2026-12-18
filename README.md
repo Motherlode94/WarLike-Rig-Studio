@@ -94,3 +94,7 @@ Tests : `node --test tests/idol-rig-batch.test.mjs`.
 Avant tout téléchargement individuel ou groupé, l'export GLB est **réimporté en mémoire** via GLTFLoader. Le test compare le nombre de sommets, les maillages skinnés, les os, les poids et indices de skinning, les morph targets, les matériaux/textures et les clips d'animation. Un échec critique bloque le téléchargement et fournit son diagnostic. Un succès **ne certifie pas la déformation en mouvement ni la ressemblance du visage**. Pour les sept Meshy, exécuter l'auto-rig sur les fichiers réels et contrôler chaque articulation en animation.
 
 Tests : `node --test tests/rig-roundtrip.test.mjs`.
+
+## Version et politique de sécurité
+
+Version 0.9.0 (`package.json`). Le site est servi avec la politique de `_headers` : scripts de ce site uniquement. three.js 0.160.1 (licence MIT) est servi depuis `vendor/` au lieu d'un CDN ; la table d'import de `index.html` est autorisée par son empreinte, que `tests/policy.test.mjs` recalcule.

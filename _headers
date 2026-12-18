@@ -1,0 +1,7 @@
+# Rig Studio : le code vient de ce site, three.js compris (vendor/). Les modèles sont ceux que l'utilisateur importe (blob:, data:).
+# L'empreinte autorise la table d'import écrite dans index.html ; tests/policy.test.mjs la recalcule.
+# 'unsafe-inline' ne concerne que les styles.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-smF3DpxM4yRimjYVdqOLYyeKNLS7kL9rJ3u2W/TVkho='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
